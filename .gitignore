@@ -1,0 +1,14 @@
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Gradle
+.gradle/
+gradle/
+build/
+out/
+
+# Misc
+*.class
+.DS_Store

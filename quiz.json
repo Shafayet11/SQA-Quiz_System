@@ -1,0 +1,258 @@
+[
+  {
+    "question": "Which is not part of system testing?",
+    "option 1": "Regression Testing",
+    "option 2": "Sanity Testing",
+    "option 3": "Load Testing",
+    "option 4": "Unit Testing",
+    "answerkey": 4
+  },
+  {
+    "question": "Which is whitebox testing technique?",
+    "option 1": "Equivalence Partitioning",
+    "option 2": "Boundary Value Analysis",
+    "option 3": "Statement Coverage",
+    "option 4": "Adhoc Testing",
+    "answerkey": 3
+  },
+  {
+    "question": "What does SQA stand for?",
+    "option 1": "Software Quantity Analysis",
+    "option 2": "Software Quality Assurance",
+    "option 3": "System Quality Approval",
+    "option 4": "Software Query Automation",
+    "answerkey": 2
+  },
+  {
+    "question": "Which testing is usually performed by developers on individual modules or functions?",
+    "option 1": "Unit Testing",
+    "option 2": "System Testing",
+    "option 3": "Acceptance Testing",
+    "option 4": "Smoke Testing",
+    "answerkey": 1
+  },
+  {
+    "question": "Black box testing focuses on:",
+    "option 1": "Internal code structure",
+    "option 2": "Compiler optimization",
+    "option 3": "Functionality without knowledge of internal code",
+    "option 4": "Code coverage metrics",
+    "answerkey": 3
+  },
+  {
+    "question": "Which technique divides input data into valid and invalid groups so that one value represents the whole group?",
+    "option 1": "Decision Table Testing",
+    "option 2": "Equivalence Partitioning",
+    "option 3": "State Transition Testing",
+    "option 4": "Statement Coverage",
+    "answerkey": 2
+  },
+  {
+    "question": "For an input field that accepts values from 1 to 100, which set represents boundary value analysis test values?",
+    "option 1": "1, 50, 100",
+    "option 2": "0, 1, 100, 101",
+    "option 3": "10, 20, 30",
+    "option 4": "-100, 0, 200",
+    "answerkey": 2
+  },
+  {
+    "question": "Which of the following is a static testing technique?",
+    "option 1": "Load Testing",
+    "option 2": "Smoke Testing",
+    "option 3": "Code Review",
+    "option 4": "Regression Testing",
+    "answerkey": 3
+  },
+  {
+    "question": "Re-running existing tests after a code change to ensure nothing else broke is called:",
+    "option 1": "Regression Testing",
+    "option 2": "Alpha Testing",
+    "option 3": "Exploratory Testing",
+    "option 4": "Stress Testing",
+    "answerkey": 1
+  },
+  {
+    "question": "A quick, shallow check to see whether a new build is stable enough for further testing is:",
+    "option 1": "Performance Testing",
+    "option 2": "Smoke Testing",
+    "option 3": "Usability Testing",
+    "option 4": "Compatibility Testing",
+    "answerkey": 2
+  },
+  {
+    "question": "Which SDLC model emphasizes a testing phase corresponding to each development phase?",
+    "option 1": "Waterfall Model",
+    "option 2": "Spiral Model",
+    "option 3": "V-Model",
+    "option 4": "Prototype Model",
+    "answerkey": 3
+  },
+  {
+    "question": "What is the first state of a defect in a typical defect life cycle?",
+    "option 1": "Assigned",
+    "option 2": "Closed",
+    "option 3": "Fixed",
+    "option 4": "New",
+    "answerkey": 4
+  },
+  {
+    "question": "Severity of a defect describes:",
+    "option 1": "How soon it should be fixed",
+    "option 2": "Who found the defect",
+    "option 3": "The impact of the defect on the system",
+    "option 4": "The cost of the test case",
+    "answerkey": 3
+  },
+  {
+    "question": "Which of the following is NOT normally part of a test case?",
+    "option 1": "Preconditions",
+    "option 2": "Test steps",
+    "option 3": "Expected result",
+    "option 4": "Application source code",
+    "answerkey": 4
+  },
+  {
+    "question": "Alpha testing is performed by:",
+    "option 1": "Internal staff at the developer's site",
+    "option 2": "End users at their own location",
+    "option 3": "Only the developers who wrote the code",
+    "option 4": "Automated tools only",
+    "answerkey": 1
+  },
+  {
+    "question": "Beta testing is performed by:",
+    "option 1": "The development team",
+    "option 2": "Real users in their own environment",
+    "option 3": "Unit testers",
+    "option 4": "Code reviewers",
+    "answerkey": 2
+  },
+  {
+    "question": "Which of the following is a non-functional testing type?",
+    "option 1": "Unit Testing",
+    "option 2": "Integration Testing",
+    "option 3": "Performance Testing",
+    "option 4": "Acceptance Testing of business rules",
+    "answerkey": 3
+  },
+  {
+    "question": "Verification answers which question?",
+    "option 1": "Are we building the right product?",
+    "option 2": "Are we building the product right?",
+    "option 3": "Is the customer happy?",
+    "option 4": "Is the product profitable?",
+    "answerkey": 2
+  },
+  {
+    "question": "Validation answers which question?",
+    "option 1": "Are we building the product right?",
+    "option 2": "Is the code well formatted?",
+    "option 3": "Are we building the right product?",
+    "option 4": "Is the documentation complete?",
+    "answerkey": 3
+  },
+  {
+    "question": "Which tool is widely used for automating web browser testing?",
+    "option 1": "Selenium",
+    "option 2": "Photoshop",
+    "option 3": "Wireshark",
+    "option 4": "Notepad",
+    "answerkey": 1
+  },
+  {
+    "question": "Which of the following is a popular defect/issue tracking tool?",
+    "option 1": "JIRA",
+    "option 2": "MySQL",
+    "option 3": "Git",
+    "option 4": "Maven",
+    "answerkey": 1
+  },
+  {
+    "question": "Statement coverage ensures that:",
+    "option 1": "Every decision outcome is tested",
+    "option 2": "Every executable statement is run at least once",
+    "option 3": "Every path in the code is tested",
+    "option 4": "Every requirement is documented",
+    "answerkey": 2
+  },
+  {
+    "question": "Cyclomatic complexity is a metric used to measure:",
+    "option 1": "The number of lines of code",
+    "option 2": "The number of test cases written",
+    "option 3": "The number of independent paths through a program",
+    "option 4": "The number of defects found",
+    "answerkey": 3
+  },
+  {
+    "question": "Which of the following is NOT a level of testing?",
+    "option 1": "Unit Testing",
+    "option 2": "Integration Testing",
+    "option 3": "System Testing",
+    "option 4": "Debugging",
+    "answerkey": 4
+  },
+  {
+    "question": "In top-down integration testing, missing lower-level modules are replaced by:",
+    "option 1": "Drivers",
+    "option 2": "Stubs",
+    "option 3": "Mocks of the UI only",
+    "option 4": "Compilers",
+    "answerkey": 2
+  },
+  {
+    "question": "In bottom-up integration testing, missing higher-level modules are simulated using:",
+    "option 1": "Stubs",
+    "option 2": "Drivers",
+    "option 3": "Patches",
+    "option 4": "Prototypes",
+    "answerkey": 2
+  },
+  {
+    "question": "Exploratory testing is best described as:",
+    "option 1": "Executing only pre-written scripts",
+    "option 2": "Simultaneous learning, test design and test execution",
+    "option 3": "Testing only after release",
+    "option 4": "Reviewing documents without running the software",
+    "answerkey": 2
+  },
+  {
+    "question": "A test plan document typically defines:",
+    "option 1": "Only the defect list",
+    "option 2": "Scope, approach, resources and schedule of testing",
+    "option 3": "Only the source code structure",
+    "option 4": "The marketing strategy",
+    "answerkey": 2
+  },
+  {
+    "question": "Stress testing evaluates:",
+    "option 1": "Behavior of the system beyond normal load limits",
+    "option 2": "Readability of the code",
+    "option 3": "Spelling mistakes in the UI",
+    "option 4": "Installation of the software only",
+    "answerkey": 1
+  },
+  {
+    "question": "Fixing a defect is generally cheapest when the defect is found during:",
+    "option 1": "The requirements phase",
+    "option 2": "The production phase",
+    "option 3": "The maintenance phase",
+    "option 4": "The acceptance testing phase",
+    "answerkey": 1
+  },
+  {
+    "question": "Retesting means:",
+    "option 1": "Running the whole test suite again",
+    "option 2": "Re-executing a previously failed test case after the fix",
+    "option 3": "Testing without test cases",
+    "option 4": "Testing on a different browser",
+    "answerkey": 2
+  },
+  {
+    "question": "User Acceptance Testing (UAT) is mainly performed by:",
+    "option 1": "Developers",
+    "option 2": "Customers or end users to accept the system",
+    "option 3": "Compiler tools",
+    "option 4": "Build engineers",
+    "answerkey": 2
+  }
+]
